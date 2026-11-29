@@ -1,6 +1,6 @@
 # **Online alışverişte satın alma niyeti**
 
-BIL545 kapsamında UCI Online Shoppers Purchasing Intention verisiyle e-ticaret oturumlarının satın alma niyetini inceleyen proje.
+BIL545 Veri Madenciliği dersi kapsamında UCI Online Shoppers Purchasing Intention verisiyle e-ticaret oturumlarının satın alma niyetini inceleyen proje.
 
 ## İçindekiler
 

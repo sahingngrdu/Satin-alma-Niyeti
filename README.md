@@ -24,6 +24,7 @@ BIL545 Veri Madenciliği dersi kapsamında UCI Online Shoppers Purchasing Intent
 - [Proje 1 notebook'u](proje1/BIL545_Proje1_EkPaket2_OznitelikSecimi.ipynb): Tam kapsamlı Bölüm 1 ve Ek Paket 2 tek Colab defterinde.
 - [Proje 1 sunumu](proje1/BIL545_Proje1_Sunum.pptx): 16 slayt.
 - [Proje 2 notebook'u](proje2/BIL545_Proje2_OnlineShoppers.ipynb): Öğretim üyesinin Proje 2 taslağından doldurulan Bölüm 1–3 ve Ek Paket analizleri.
+- [Google Drive proje klasörü](https://drive.google.com/drive/folders/1nhzVjE6sals8WUfmC3DE99l9NttwBMJh?usp=sharing): Proje dosyaları.
 
 Proje 1'in Bölüm 2 ve Bölüm 3'ü bu notebook'ta henüz yer almıyor; bunlar grubun diğer teslim çalışmalarıyla birleştirilmelidir.
 
